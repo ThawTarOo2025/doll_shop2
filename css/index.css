@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    block-size: border-box;
+}
+
+::-webkit-scrollbar{
+    width: 0;
+}
+
+::selection{
+    color: white;
+    background-color:plum;
+}
+
+body{
+    background-color: azure;
+}
+
+/* Navbar */
+
+.navbar{
+    margin: auto;
+    padding: 25px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: whitesmoke;
+    font-family: 'Raleway',sans-serif;
+
+
+
+}
